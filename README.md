@@ -3,7 +3,7 @@
 A single-page static site for **VERSO**, an independent design studio in
 Hurghada, Egypt, working in brand identity, packaging and editorial.
 
-The site is an index of the studio's published work: fifteen self-initiated
+The site is an index of the studio's published work: eighteen self-initiated
 concept projects, each linking to its full case study on
 [Behance](https://www.behance.net/versostudio2), plus a short studio
 description and contact links.
